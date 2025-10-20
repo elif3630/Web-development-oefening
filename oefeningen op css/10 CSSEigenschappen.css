@@ -1,0 +1,22 @@
+body{
+    font-family: Arial ;
+    background-color: silver;
+}
+header{
+    background: rgb(172, 62, 130); 
+    height: 100px; 
+}
+footer{
+    background: blue;
+    color: white;
+    clear: right;
+}
+nav{
+    background: green;
+    width: 200px;
+    height: 150px;
+    float: left;
+}
+article{
+    background: red;
+}

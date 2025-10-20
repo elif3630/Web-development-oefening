@@ -1,0 +1,28 @@
+body
+{
+background: silver;
+}
+header
+{
+background: yellow;
+height: 50px;
+}
+article
+{
+font-family: Verdana;
+background: blue;
+color: white;
+}
+nav
+{
+float: right;
+background: white;
+height: 200px;
+width: 500px;
+}
+footer
+{
+clear: right;
+background: yellow;
+height: 50px;
+}

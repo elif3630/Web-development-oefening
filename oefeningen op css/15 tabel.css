@@ -1,0 +1,14 @@
+table{
+    border: 2px solid green;
+
+}
+th{
+    border: 2px solid red;
+    background-color: grey;
+}
+td{
+    border: 2px solid blue;
+    text-align: center;
+    padding: 5px;
+    width: 150px;
+}

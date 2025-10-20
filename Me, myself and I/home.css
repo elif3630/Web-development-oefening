@@ -1,0 +1,28 @@
+nav
+{
+    background-color: rgb(233, 80, 80);
+    margin-top: 4px;
+    margin-left: 4px;
+    margin-right: 4px;
+    padding: 10px;
+}
+main
+{
+    float: left;
+}
+article
+{
+    padding: 2px;
+    margin: 6px;
+}
+footer{
+    background-color: rgb(233, 80, 80);
+    margin-bottom: 10px;
+    margin-left: 4px;
+    margin-right: 4px;
+    padding: 10px;
+    text-align: center;
+}
+body{
+    background-color: rgb(206, 73, 124);
+}

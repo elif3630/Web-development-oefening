@@ -1,0 +1,33 @@
+body{
+    background-color: grey;
+    height: 420px;
+}
+header{
+    color: white;
+    background-color: red;
+}
+nav{
+    height: 400px;
+    width: 100px;
+    color: white;
+    background-color: green;
+    clear: both;
+    float: left;
+}
+main{
+    background-color: yellow;
+    margin-left: 100px;
+    height: 400px;
+}
+article{
+    background-color: white;
+    margin-left: 100px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+footer{
+    background-color: blue;
+    color: white;
+    clear: both;
+    margin:5px 25px;
+}
